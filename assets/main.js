@@ -42,7 +42,7 @@
     return '<article class="event">' +
       '<div class="datebox"><div class="m">' + MON[x.getMonth()] + '</div><div class="d">' + x.getDate() + '</div><div class="w">' + DAY[x.getDay()] + "</div></div>" +
       '<div class="e-body"><h3>' + title + "</h3>" + (m ? '<div class="meta">' + m + "</div>" : "") +
-      (e.summary ? "<p>" + esc(e.summary) + "</p>" : "") + (r ? '<div class="cta-row e-cta">' + r + "</div>" : "") + "</div>" +
+      (e.summary ? "<p>" + esc(e.summary) + "</p>" : "") + (r || (e.flyer && !(e.type === "speaker" && e.speaker)) ? '<div class="cta-row e-cta">' + r + (e.flyer && !(e.type === "speaker" && e.speaker) ? '<a class="btn small ghost" href="' + esc(e.flyer) + '" target="_blank" rel="noopener">View flyer</a>' : "") + "</div>" : "") + "</div>" +
       '<span class="type t-' + esc(e.type) + '">' + (TYPE[e.type] || esc(e.type)) + "</span></article>";
   }
   $("#upcoming").innerHTML = upcoming.length ? upcoming.map(eventCard).join("") :

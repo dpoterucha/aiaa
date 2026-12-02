@@ -90,7 +90,7 @@ window.EVENTS = [
       highlights: []
     },
     summary:
-      "Hear from a Boeing aerospace industry professional about life and work in the industry. Open to all UW students. Food provided!",
+      "Brent Shultz, an aerospace industry professional at Boeing, joined us to talk about life and work in the aerospace industry.",
     takeaways: [],                 // fill in after the talk
     rsvp: "https://www.canvaqr.com/RGWXfKQd3_",
     rsvpLabel: "RSVP on Handshake",
@@ -131,6 +131,17 @@ window.EVENTS = [
       { label: "The Franck Lab", url: "https://francklab.me.wisc.edu/staff/franck-christian/" },
       { label: "CoE Faculty Focus", url: "https://engineering.wisc.edu/blog/faculty-focus-christian-franck/" }
     ]
+  },
+  {
+    date: "2026-12-02",
+    time: "5:00–7:00 PM",
+    location: "Mechanical Engineering, Room 1153",
+    type: "social",
+    title: "Movie night: Home Alone",
+    summary: "A chapter movie night featuring Home Alone. Bring a friend!",
+    flyer: "assets/events/2026-12-02-movie-night-flyer.jpg",
+    slides: "",
+    photos: []
   },
   {
     date: "2026-10-28",
