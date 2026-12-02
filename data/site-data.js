@@ -107,17 +107,17 @@ window.EVENTS = [
     title: "Faculty guest speaker: Professor Christian Franck",
     speaker: {
       name: "Christian Franck",
-      role: "Bjorn Borgen Professor of Mechanical Engineering",
+      role: "Professor of Mechanical Engineering",
       org: "UW–Madison",
       highlights: ["Caltech Aeronautics", "Brain injury research", "AE 423"]
     },
     summary:
-      "Professor Franck sat down with us to talk about how he went from aerospace engineering to running a lab that studies traumatic brain injuries.",
+      "Professor Christian Franck joined us for a conversation about his journey from aerospace engineering to leading traumatic brain injury research here at UW–Madison.",
     takeawaysTitle: "What we talked about",
     takeaways: [
-      "His path: aerospace at UVA, then a master's and PhD in Aeronautics at Caltech, where he also got his pilot's license.",
-      "Switching fields into brain injury research, and building his lab at Brown and now here at UW.",
-      "Advice for students who are still figuring out what they want to do."
+      "His path from aerospace engineering at UVA to a master's and PhD in Aeronautics at Caltech, where he also earned his pilot's license.",
+      "His move into brain injury research, and building his lab at Brown University and now at UW–Madison.",
+      "Advice for students who are still exploring what they want to pursue."
     ],
     rsvp: "",
     flyer: "assets/events/2026-11-18-christian-franck-flyer.jpg",
