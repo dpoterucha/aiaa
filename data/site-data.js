@@ -82,21 +82,21 @@ window.EVENTS = [
     time: "4:30–5:45 PM",
     location: "Engineering Hall, Room 1610",
     type: "speaker",
-    title: "Industry guest speaker: Brent Shultz of Boeing",
+    title: "Boeing fireside chat with Brent Schultz",
     speaker: {
-      name: "Brent Shultz",
+      name: "Brent Schultz",
       role: "Aerospace industry professional",
       org: "Boeing",
-      highlights: []
+      highlights: ["Space Shuttle", "P-8A", "Wisconsin → Texas → Washington"]
     },
     summary:
-      "Brent Shultz, an aerospace industry professional at Boeing, joined us to talk about life and work in the aerospace industry.",
+      "We hosted a fireside chat with Brent Schultz from Boeing, joined by Professor Jennifer Franck from UW Mechanical Engineering. Brent talked through his career, from Wisconsin to Texas to Washington, working on everything from the Space Shuttle to the P-8A.",
     takeaways: [],                 // fill in after the talk
     rsvp: "https://www.canvaqr.com/RGWXfKQd3_",
     rsvpLabel: "RSVP on Handshake",
     flyer: "assets/events/2026-11-05-boeing-flyer.jpg",
     photos: [],
-    slides: "",
+    slides: "slides/2026-11-05-boeing-fireside-chat.pdf",
     links: []
   },
   {
@@ -104,23 +104,20 @@ window.EVENTS = [
     time: "4:00–5:00 PM",
     location: "Engineering Hall, Room 2535",
     type: "speaker",
-    title: "Faculty guest speaker: a conversation with Professor Christian Franck",
+    title: "Faculty guest speaker: Professor Christian Franck",
     speaker: {
       name: "Christian Franck",
-      role: "Bjorn Borgen Professor of Mechanical Engineering · Director, Center for Traumatic Brain Injury",
+      role: "Bjorn Borgen Professor of Mechanical Engineering",
       org: "UW–Madison",
-      highlights: ["Caltech Aeronautics PhD", "Traumatic brain injury research", "PANTHER program", "AE 423: Flight Dynamics and Controls"]
+      highlights: ["Caltech Aeronautics", "Brain injury research", "AE 423"]
     },
     summary:
-      "A conversation with Professor Christian Franck about his path from aerospace engineering (BS at the University of Virginia, MS and PhD in Aeronautics at Caltech) to leading traumatic brain injury research at UW–Madison, where he directs the Center for Traumatic Brain Injury and the PANTHER program and teaches AE 423: Flight Dynamics and Controls.",
+      "Professor Franck sat down with us to talk about how he went from aerospace engineering to running a lab that studies traumatic brain injuries.",
     takeawaysTitle: "What we talked about",
     takeaways: [
-      "Getting started: what first sparked his interest in engineering and aviation, and studying aerospace engineering at UVA.",
-      "Caltech: his graduate research in aeronautics, aerospace experience including NASA JPL and a Eurofighter flight team, and earning his pilot's license.",
-      "Changing fields: moving from aerospace into brain trauma and cellular biomechanics as a postdoc at Harvard.",
-      "Becoming a professor: building his own research group at Brown University, then moving to UW–Madison in 2018.",
-      "The Franck Lab today: how mechanical forces affect the brain and other biological systems, and leading PANTHER, a multi-institution research program with more than 30 principal investigators.",
-      "Advice for students: teaching, hands-on experience, what he looks for in research students, and how to figure out what you want to pursue."
+      "His path: aerospace at UVA, then a master's and PhD in Aeronautics at Caltech, where he also got his pilot's license.",
+      "Switching fields into brain injury research, and building his lab at Brown and now here at UW.",
+      "Advice for students who are still figuring out what they want to do."
     ],
     rsvp: "",
     flyer: "assets/events/2026-11-18-christian-franck-flyer.jpg",
