@@ -79,14 +79,14 @@
     });
     if (e.flyer) media.push('<figure class="flyer"><a href="' + esc(e.flyer) + '" target="_blank" rel="noopener"><img src="' + esc(e.flyer) + '" alt="Event flyer" loading="lazy"></a><figcaption>Event flyer</figcaption></figure>');
     var tk = e.takeaways || [];
-    var pending = !e.slides && isPast ? '<span class="slides-pending">Slides coming soon</span>' : "";
+    var pending = !e.slides && e.slides !== false && isPast ? '<span class="slides-pending">Slides coming soon</span>' : "";
     return '<article class="speaker' + (isPast ? "" : " upcoming") + '" id="speaker-' + e.date + '">' +
       '<div class="speaker-side">' + (isPast ? "" : '<span class="soon">Upcoming</span>') + '<div class="speaker-avatar">' + (s.photo ? '<img src="' + esc(s.photo) + '" alt="' + esc(s.name) + '">' : initials(s.name)) + "</div>" +
       "<div>" + (s.org ? '<div class="org">' + esc(s.org) + "</div>" : "") + '<p class="name">' + esc(s.name) + '</p><p class="role">' + esc(s.role || "") + "</p></div></div>" +
       '<div class="speaker-main"><div class="date">' + longDate(e.date) + (meta(e) ? " · " + meta(e) : "") + "</div><h3>" + esc(e.title) + "</h3>" +
       ((s.highlights || []).length ? '<div class="tags">' + s.highlights.map(function (h) { return '<span class="tag">' + esc(h) + "</span>"; }).join("") + "</div>" : "") +
       (e.summary ? "<p>" + esc(e.summary) + "</p>" : "") +
-      (tk.length ? '<h4 class="tk-head">Key takeaways</h4><ul class="takeaways">' + tk.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" : "") +
+      (tk.length ? '<h4 class="tk-head">' + esc(e.takeawaysTitle || "Key takeaways") + '</h4><ul class="takeaways">' + tk.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" : "") +
       (media.length ? '<div class="media">' + media.join("") + "</div>" : "") +
       (btns.length || pending ? '<div class="cta-row">' + btns.join("") + pending + "</div>" : "") +
       (e.slides && /\.pdf($|\?)/i.test(e.slides) ? '<details class="slides-wrap"><summary>Flip through the slides here</summary><div class="slides-frame"><iframe data-src="' + esc(e.slides) + '#view=FitH" title="Slides from ' + esc(s.name) + '"></iframe></div></details>' : "") +
